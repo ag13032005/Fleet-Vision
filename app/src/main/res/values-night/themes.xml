@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (Night). -->
+    <style name="Theme.FleetVision" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/strong_cyan</item>
+        <item name="colorPrimaryVariant">@color/black</item>
+        <item name="colorOnPrimary">@color/jet_black</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/royal_gold</item>
+        <item name="colorSecondaryVariant">@color/grapefruit_pink</item>
+        <item name="colorOnSecondary">@color/jet_black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Backgrounds -->
+        <item name="android:windowBackground">@color/jet_black</item>
+        <item name="colorSurface">#1E1E1E</item>
+        <item name="colorOnSurface">@color/white</item>
+
+        <!-- Text Colors -->
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">#B0BEC5</item>
+    </style>
+
+    <style name="Theme.FleetVision.AppBarOverlay" parent="ThemeOverlay.MaterialComponents.ActionBar">
+        <item name="colorControlNormal">?attr/colorOnPrimary</item>
+        <item name="actionMenuTextColor">?attr/colorOnPrimary</item>
+        <item name="android:textColorPrimary">?attr/colorOnPrimary</item>
+    </style>
+
+    <style name="Theme.FleetVision.PopupOverlay" parent="ThemeOverlay.MaterialComponents.Dark" />
+</resources>
